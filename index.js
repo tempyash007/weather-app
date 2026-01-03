@@ -9,7 +9,7 @@ const humidityEl = document.getElementById("humidity");
 const minTempEl = document.getElementById("minTemp");
 const maxTempEl = document.getElementById("maxTemp");
 
-const API_KEY = '8d3d061ac0a70a3c7169c5cd33ce6c23';
+const API_KEY = 'YOUR_API_KEY';
 
 const toCelsius = (k) => Math.round(k - 273.15);
 
